@@ -1,4 +1,4 @@
-DevChat operates workflows defined by YAML files, with the syntax inspired by key concepts in [CircleCI configuration](https://circleci.com/docs/configuration-reference/), such as commands, jobs, and workflows.
+DevChat operates workflows defined by YAML files, with the syntax inspired by key concepts in [CircleCI configuration](https://circleci.com/docs/configuration-reference/), such as commands, jobs, and workflows (a side benefit is that OpenAI models can assist in generating the YAML files, as they have been trained on CircleCI's syntax).
 
 # Design Principles
 
