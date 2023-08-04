@@ -4,7 +4,7 @@ DevChat operates workflows defined by YAML files. The YAML syntax of DevChat wor
 
 The DevChat workflow schema adheres to the following principles:
 
-- **Unify manually designed and AI designed workflows**. Each command corresponds to an [OpenAI function](https://platform.openai.com/docs/guides/gpt/function-calling), for example, and can be controlled by AI. The unified syntax is crucial, providing users with the flexibility to choose the most suitable method for constructing each individual workflow as desired. Users have the option to:
+- **Unify the manually controlled and AI controlled workflows**. Each command corresponds to an [OpenAI function](https://platform.openai.com/docs/guides/gpt/function-calling), for example, and can be controlled by AI. The unified syntax is crucial, providing users with the flexibility to choose the most suitable method for constructing each individual workflow as desired. Users have the option to:
   - Manually craft static workflows as YAML files for use with DevChat CLI or VS Code extension, or
   - Delegate the dynamic workflow to AI's control, by supplying necessary functions in a prompt.
 - **Easy to Use**. Commands can be seamlessly integrated into a DevChat prompt as OpenAI functions and run through DevChat. Commands and functions are made interchangeable in DevChat.
